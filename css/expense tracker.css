@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-style: script;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    background: beige;
+    display: grid;
+    place-items: center;
+}
+
+.container {
+    width: 800px;
+    height: 600px;
+    background: white;
+    display: flex;
+}
+
+.ledger{
+    background-color: saddlebrown;
+    padding: 20px;
+    flex: 1;
+    color: white;
+}
+
+.ledger h2 {
+     font-weight: 400;
+    margin-bottom: 5px;
+    padding: 5px;
+    color: blueviolet;
+}
+
+.ledger h4,
+.ledger h1 {
+    font-weight: 400;
+    margin-bottom: 5px;
+    padding: 5px;
+}
+
+.inc-exp-container {
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+}
+
+.inc-exp-container div {
+    text-align: center;
+    text-transform: uppercase;
+    padding: 15px;
+    font-size: 18px;
+    flex: 1;
+}
+
+.inc-exp-container div p {
+    font-size: 20px;
+}
+
+.inc-exp-container div.inc {
+    color: red;
+    border: 2px solid red;
+}
+
+.inc-exp-container div.exp {
+    color: green;
+    border: 2px solid green;
+}
+
+.form {
+    padding: 4px;
+    margin-top: 15px;
+}
+
+.form-control {
+    margin-top: 20px;
+}
+
+label {
+    display: inline-block;
+    margin: 10px 0;
+    font-size: 18px;
+    font-weight: 400px;
+}
+
+input[type="text"],
+input[type="number"] {
+    border: 1px solid whitesmoke;
+    display: block;
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+    outline: none;
+    border-radius: 3px;
+}
+
+.btn {
+    background-color: lightskyblue;
+    color: white;
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 8px;
+    font-size: 14px;
+    border: 0;
+    border-radius: 3px;
+
+}
+
+.transaction {
+    flex: 1;
+}
