@@ -21,7 +21,7 @@ body {
 }
 
 .ledger{
-    background-color: saddlebrown;
+    background-color: lightcoral;
     padding: 20px;
     flex: 1;
     color: white;
@@ -109,6 +109,90 @@ input[type="number"] {
 
 }
 
-.transaction {
+ .transaction {
     flex: 1;
+    padding: 20px;
+    flex-direction: 1px solid white;
+    overflow-y: scroll;
+}
+
+.transaction h3 {
+    padding: 10px;
+    border: 1px solid black;
+    margin-bottom: 4px;
+    font-weight: 400;
+    text-align: center;
+    color: brown;
+}
+
+.trans {
+    list-style-type: none;
+}
+
+.trans li {
+    background-color: wheat;
+    color: black;
+    padding: 10px;
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 400;
+    cursor: pointer;
+    position: relative;
+}
+
+.trans li.inc {
+    border-left: 5px solid green;
+}
+
+.trans li.exp {
+    border-left: 5px solid red;
+}
+
+.btn-del {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-weight: 600;
+    color: white;
+    background-color: red;
+    border: none;
+    font-size: 18px;
+    line-height: 20px;
+    cursor: pointer;
+    top: -10px;
+    right: -10px;
+    opacity: 0;
+}
+
+.trans li:hover .btn-del {
+    opacity: 1;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: black;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: lightskyblue;
+    border-radius: 8px;
+}
+
+@media (max-width: 950px) {
+    .container{
+        width: 80%;
+        height: auto;
+        flex-direction: column;
+        padding: 5px;
+    }
+
+    .inc-exp-container {
+        flex-direction: column;
+        gap: 30px;
+    }
 }

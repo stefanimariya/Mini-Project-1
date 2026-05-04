@@ -9,19 +9,23 @@
     <body>
 
         <div class="sign">
-            <form>
+            <form id="form">
                 <h1>Sign Up</h1>
                 <div class="form-sig">
-                    <input type="text" id="username" name="username" placeholder="Username" required>
+                    <input type="text" id="username" name="username" placeholder="Username">
+                    <small id="userError"></small>
                 </div>
                 <div class="form-sig">
-                    <input type="email" id="email" name="email" placeholder="Email" required>
+                    <input type="email" id="email" name="email" placeholder="Email">
+                    <small id="emailError"></small>
                 </div>
                 <div class="form-sig">
-                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <input type="password" id="password" name="password" placeholder="Password">
+                    <small id="passError"></small>
                 </div>
                 <div class="form-sig">
-                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password">
+                    <small id="confirmError"></small>
                 </div>
                
                <button type="submit" class="btn">Sign Up</button>
